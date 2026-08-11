@@ -1,11 +1,14 @@
-import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
+import AulaHookSimples from './src/componentes/AulaHookSimples';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
+      <AulaHookSimples>
+
+      </AulaHookSimples>
+      <Text style={styles.programa}>Contador de Click</Text>
+      <Text style={styles.credito}>Desenvolvido por : Nathan Martens - 2026</Text>
     </View>
   );
 }
@@ -13,8 +16,20 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#fff',
+    backgroundColor: '#742828ff',
     alignItems: 'center',
     justifyContent: 'center',
+
   },
+  programa: {
+    fontWeight: 'bold',
+    fontSize: 15,
+    color: 'white'
+  },
+  credito: {
+    fontWeight: '500',
+    fontSize: '15',
+    fontStyle: 'italic',
+    color: 'white',
+  }
 });
